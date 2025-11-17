@@ -24,7 +24,7 @@ int main(void)
     int nb;
     int new_terme;
 
-    printf("Entrez le n fibonnaci");
+    printf("Entrez le n fibonnaci : ");
     scanf("%d", &nb);
 
     for (int i = 0; i < nb; i++)

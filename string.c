@@ -10,7 +10,6 @@ int main(void)
 
     printf("BONJOUR , %s\n", prenom);
     printf("La longueur de votre prenom est %d\n", strlen(prenom));
-
-
+    
     return 0;
 }
